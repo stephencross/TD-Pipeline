@@ -1,0 +1,10 @@
+.env
+.claude/settings.local.json
+.DS_Store
+venv/
+pipeline_work/
+restream_token.json
+youtube_token.json
+client_secrets.json
+__pycache__/
+*.pyc
